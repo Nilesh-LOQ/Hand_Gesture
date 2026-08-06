@@ -55,7 +55,7 @@ def draw_ui(frame, left_wrist, right_wrist, smooth_angle, fps, normalized):
     angle_text = f"Angle:{int(smooth_angle)}"
     fps_text = f"FPS:{int(fps)}"
     normalized_text = f"Steering:{normalized:.2f}"
-    cv2.putText(frame, angle_text, (20, 100), cv2.FONT_HERSHEY_COMPLEX, 1, (0, 255, 0), 1)
+    cv2.putText(frame, angle_text, (20, 100), cv2.FONT_HERSHEY_COMPLEX, 1, (255, 255, 0), 1)
     cv2.putText(frame, fps_text, (20, 70), cv2.FONT_HERSHEY_COMPLEX, 1, (0, 255, 0), 1)
     cv2.putText(frame, normalized_text, (20, 130), cv2.FONT_HERSHEY_COMPLEX, 1, (0, 255, 0), 1)
 
